@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "McFlyBot3000",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "7L_SMP_is_real.aternos.me",
-    "port": 62213,
-    "version": "",
+    "ip": "McFlysMC.aternos.me:52628",
+    "port": 52628,
+    "version": "26.1.2",
     "try-creative": false
   },
   "position": {
